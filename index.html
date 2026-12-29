@@ -1,87 +1,126 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Star Galaxy</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body, html {
-            height: 100%;
-            background-color: #000;
-            overflow: hidden;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-
-        .star {
-            position: absolute;
-            border-radius: 50%;
-            background-color: white;
-            animation: twinkle 2s infinite ease-in-out;
-            opacity: 0;
-        }
-
-        @keyframes twinkle {
-            0% {
-                transform: scale(0);
-                opacity: 0;
-            }
-            50% {
-                opacity: 1;
-                transform: scale(1);
-            }
-            100% {
-                opacity: 0;
-                transform: scale(0);
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ginder Singh — Apps, tools &amp; games</title>
+<meta name="description" content="Explore AFTERME, a ghost chase for Android, along with iOS widgets and open-source tools for Android and Apple developers.">
+<link rel="canonical" href="https://ginder-singh.github.io/">
+<meta name="theme-color" content="#faf9f4">
+<meta property="og:title" content="Ginder Singh — Apps, tools &amp; games">
+<meta property="og:description" content="Our games, apps and open-source projects for Android and iOS.">
+<meta property="og:image" content="https://ginder-singh.github.io/studio.png">
+<meta property="og:url" content="https://ginder-singh.github.io/">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="mark.svg">
+<link rel="preload" as="font" href="fonts/dm.woff" type="font/woff" crossorigin>
+<link rel="preload" as="font" href="fonts/editorial.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="studio.css">
 </head>
 <body>
-
-<script>
-    const numberOfStars = 500; // Number of stars to be created
-
-    function createStar() {
-        const star = document.createElement('div');
-        star.classList.add('star');
-
-        // Random size between 1px and 3px
-        const size = Math.random() * 3 + 1;
-        star.style.width = `${size}px`;
-        star.style.height = `${size}px`;
-
-        // Random position across the window
-        const x = Math.random() * window.innerWidth;
-        const y = Math.random() * window.innerHeight;
-        star.style.left = `${x}px`;
-        star.style.top = `${y}px`;
-
-        // Random delay and duration for the animation
-        const delay = Math.random() * 5 + 's';  // Delay before starting the animation
-        const duration = Math.random() * 2 + 2 + 's'; // Duration of the twinkle effect
-        star.style.animationDelay = delay;
-        star.style.animationDuration = duration;
-
-        // Append the star to the body
-        document.body.appendChild(star);
-    }
-
-    // Generate initial stars
-    for (let i = 0; i < numberOfStars; i++) {
-        createStar();
-    }
-
-    // Optional: Keep creating stars every 500ms for an ongoing effect
-    setInterval(createStar, 500);
-</script>
-
-</body>
-</html>
+<a class="skip" href="#work">Skip to projects</a>
+<header class="wrap top">
+<a class="brand" href="./"><img src="mark.svg" width="40" height="37" alt="">Ginder Singh</a>
+<nav aria-label="Main"><a href="#work">Projects</a><a class="git" href="https://github.com/Ginder-Singh">GitHub <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="pill" href="mailto:ginderksingh@gmail.com">Get in touch <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a></nav>
+</header>
+<main class="wrap">
+<div class="masthead">
+<div class="intro">
+<h1>We make apps,<br>tools &amp; <em>games.</em></h1>
+<p>We build for Android and iOS and share the tools that help us do it.</p>
+</div>
+<div class="illustration"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 482" class="terminal" role="img" aria-label="Smiling blue desktop computer with a keyboard and a wired mouse">
+<defs>
+ <pattern id="dots" patternUnits="userSpaceOnUse" width="5" height="5"><circle cx="2" cy="2" r="1" fill="#192244" opacity=".54"/></pattern>
+ <pattern id="paperDots" patternUnits="userSpaceOnUse" width="11" height="11"><circle cx="5" cy="5" r="1.25" fill="#7790e6" opacity=".7"/></pattern>
+ <pattern id="scan" patternUnits="userSpaceOnUse" width="4" height="5"><path d="M0 0H4" stroke="#b7e6ff" stroke-width="1" opacity=".15"/></pattern>
+ <radialGradient id="dotFade"><stop offset=".53" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+ <mask id="fadeDots"><ellipse cx="314" cy="237" rx="314" ry="243" fill="url(#dotFade)"/></mask>
+ <linearGradient id="glass" x2="0" y2="1"><stop stop-color="#182650"/><stop offset="1" stop-color="#10162c"/></linearGradient>
+ <path id="spark" d="M0-23C2-7 6-3 19 0 6 3 2 7 0 23-2 7-6 3-19 0-6-3-2-7 0-23Z"/>
+ <rect id="key" width="15" height="10" rx="2"/>
+ <g id="keys"><use href="#key"/><use href="#key" x="18"/><use href="#key" x="36"/><use href="#key" x="54"/><use href="#key" x="72"/><use href="#key" x="90"/><use href="#key" x="108"/><use href="#key" x="126"/><use href="#key" x="144"/><use href="#key" x="162"/></g>
+</defs>
+<rect width="620" height="482" fill="url(#paperDots)" mask="url(#fadeDots)"/>
+<g stroke="#13192d" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M55 387 232 299 520 331 367 446Z" fill="#d1dafe" stroke="none"/>
+<path d="M140 385 301 300 504 328 352 412Z" fill="#1b2030"/>
+<path d="M459 265C560 230 587 287 535 319 496 343 461 323 481 305 509 280 591 333 544 369 516 391 475 362 441 401" fill="none" stroke-width="6"/>
+<path d="M209 319 C168 312 96 282 95 302 S124 317 117 347" fill="none"/>
+<!-- The plinth, case and vents. -->
+<path d="M170 289 457 260 458 323Q458 328 450 332L371 373Q365 376 356 375L167 349Q158 348 158 340V309Z" fill="#2341be"/>
+<path d="m160 313 206 25v36l-198-25q-10-1-10-10z" fill="#7899fa"/>
+<path d="M153 79 243 35Q254 30 268 32L480 60Q499 63 499 86V270Q499 290 483 299L390 349 360 219Z" fill="#3758e5"/>
+<path d="M403 122 490 68Q501 73 499 91V270Q499 290 483 299L395 345Z" stroke="none" fill="url(#dots)"/>
+<path d="M146 84 245 34Q253 30 267 32L476 59Q488 60 494 66L394 121Z" fill="#c1d3ff"/>
+<path d="M184 80 248 46Q254 43 269 45L451 67" stroke="#f1f5ff" fill="none" stroke-width="4"/>
+<path d="M420 108 481 76Q489 72 489 87" stroke="#8cabff" fill="none" stroke-width="3"/>
+<path d="M446 97v220" fill="none" stroke-width="2.5"/>
+<g stroke-width="5"><path d="M457 123v50m8-54v50m8-54v50m8-54v50M418 271v39m8-43v39m8-43v39"/></g>
+<g transform="matrix(1 .135 0 1 130 75)">
+<rect width="277" height="238" rx="22" fill="#5175f4"/>
+<path d="M13 177V25Q13 12 26 12H255" fill="none" stroke="#93baff" stroke-width="6"/>
+<rect x="18" y="17" width="239" height="169" rx="24" fill="#253fb4" stroke-width="3"/>
+<path d="M23 174Q27 185 46 185H230Q256 185 256 163V42L237 54 42 162Z" fill="#96b4ff" stroke-width="2"/>
+<rect x="34" y="30" width="206" height="141" rx="24" fill="url(#glass)" stroke-width="5"/>
+<rect x="34" y="30" width="206" height="141" rx="24" fill="url(#scan)" stroke="none"/>
+<path d="M48 81V57Q48 42 65 42H95" fill="none" stroke="#465984" stroke-width="4"/>
+<g fill="#b2fff2" stroke="none">
+<g class="eyes"><path d="M89 69h15v26H89zm78 0h15v26h-15z"/></g>
+<path d="M91 111h12v10h12v9h41v-9h12v-10h12v15h-10v9h-12v7h-45v-7h-12v-9H91Z"/>
+<path d="M75 107h9m104 0h9" stroke="#709dfd" stroke-width="6"/>
+</g>
+<g stroke-width="3"><rect x="25" y="202" width="38" height="17" rx="5" fill="#1f3290"/>
+<rect x="25" y="202" width="20" height="17" rx="4" fill="#f9edd4"/><circle class="light" cx="79" cy="210" r="5.5" fill="#cbff84"/>
+<rect x="146" y="201" width="108" height="12" rx="6" fill="#111b38"/><path d="M155 216h90" stroke="#a3bcff" stroke-width="2"/></g>
+</g>
+<!-- Mechanical keyboard. -->
+<path d="m28 388 83-46 226 34v13q0 3-6 7l-68 47q-5 4-12 3L37 413q-9-1-9-10Z" fill="#3758d8"/>
+<path d="m28 388 228 33v25L35 413q-7-1-7-11Z" fill="#7a9eff"/>
+<path d="M31 385l74-49q4-3 13-2l212 33q14 2 5 10l-73 51q-6 4-12 3L34 397q-11-2-3-12Z" fill="#d5e2ff"/>
+<g transform="matrix(1 .155 -1.12 .765 119 341)" stroke-width="2.5" stroke-linejoin="round" fill="#fdf9eb">
+<use href="#keys"/><use href="#key" x="180" fill="#496ef1"/>
+<use href="#keys" y="14" x="5"/><use href="#keys" y="28" x="2"/>
+<rect x="182" y="14" width="14" height="24" rx="3" fill="#182650"/>
+<use href="#key" x="2" y="42"/><use href="#key" x="20" y="42"/>
+<rect x="38" y="42" width="120" height="10" rx="3" fill="#fff9e9"/><use href="#key" x="161" y="42"/><use href="#key" x="179" y="42"/>
+</g>
+<path d="M380 432q-6-10 2-19l27-21c19-15 46-3 54 7q11 13 0 23l-27 20q-8 7-25 4l-18-4q-10-2-13-10Z" fill="#3553d0"/>
+<path d="M381 425q-2-6 3-13l25-20q21-16 47 0 9 6 4 12l-32 25q-7 6-18 4l-18-3Z" fill="#d5e2ff" stroke-width="3"/>
+<path d="M403 398l42 17m-20-9 18-15" fill="none" stroke-width="2.5"/>
+<use href="#spark" transform="translate(81 160) scale(1.21)" fill="#ffdb60" stroke-width="2.8"/>
+<use href="#spark" transform="translate(545 169) scale(.92)" fill="#fffef7" stroke-width="3.7"/>
+<use href="#spark" transform="translate(523 202) scale(.52)" fill="#3758e5" stroke-width="4"/>
+<path d="M102 95 74 81m42-8-14-27m40 18 1-16m390 34 16-15m-23-2 4-16" stroke-width="5.5" fill="none"/>
+</g></svg></div>
+</div>
+<section id="work" aria-labelledby="feature-heading">
+<div class="sectionhead"><h2 id="feature-heading"><span class="dot"></span>Featured project</h2><span class="line"></span><span class="edition">01 / 04</span></div>
+<a class="feature" href="afterme/" aria-label="Explore AFTERME, a ghost chase game coming to Android">
+<img class="scene" src="afterme/assets/chase.webp" width="1795" height="876" alt="">
+<div class="caption"><span class="format">Game &nbsp; / &nbsp; Android</span>
+<h3><img class="title" width="820" height="172" src="afterme/assets/afterme.webp" alt="AFTERME"></h3>
+<p>Every move you make, a ghost repeats three seconds later. How far can you run from your past?</p>
+<span class="explore">Explore the game <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h17m-7-7 7 7-7 7"/></svg></span>
+</div>
+</a>
+</section>
+<section id="projects" aria-labelledby="other-heading">
+<div class="sectionhead"><h2 id="other-heading"><span class="dot"></span>Apps &amp; tools</h2><span class="line"></span><span class="edition">02 — 04</span></div>
+<div class="items">
+<a class="item" href="https://github.com/Ginder-Singh/iOSLockWidget">
+<div class="stamp corn"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="3" width="28" height="42" rx="7" fill="#f9fbff"/><rect x="15" y="14" width="18" height="10" rx="2" fill="#7298ff"/><path d="M20 8h7M21 40h6M16 29h6m5 0h5"/></svg></div>
+<span class="format">iOS &nbsp; / &nbsp; Swift</span><h3>iOSLockWidget <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+<p>Explore a Swift project for building widgets on the iPhone Lock Screen.</p></a>
+<a class="item" href="https://github.com/Ginder-Singh/vectorToApple">
+<div class="stamp lemon"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M10 35Q9 13 38 10"/><path d="M5 30h10v10H5zm28-25h10v10H33z" fill="white"/><path d="m20 20 21 8-9 3-3 10Z" fill="#ffad48"/></svg></div>
+<span class="format">Tool &nbsp; / &nbsp; Python</span><h3>vectorToApple <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+<p>Turn Android vector drawables into a ready-to-use asset catalog for Xcode.</p></a>
+<a class="item" href="https://github.com/Ginder-Singh/AndroidXliff">
+<div class="stamp mint"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M6 5h25v23H17l-9 6v-6H4V7Z" fill="white"/><path d="m10 22 6-12 6 12m-9-4h7"/><path d="M22 23h22v16h-4v6l-8-6H22Z" fill="#6bddad"/><path d="M28 31h10m-4-4 4 4-4 4"/></svg></div>
+<span class="format">Tool &nbsp; / &nbsp; Kotlin</span><h3>AndroidXliff <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></h3>
+<p>Convert Android strings to XLIFF for translation, then bring them back to XML.</p></a>
+</div></section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="./"><img src="mark.svg" alt="" width="32" height="30">Ginder Singh</a><a href="mailto:ginderksingh@gmail.com">ginderksingh@gmail.com <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="https://github.com/Ginder-Singh">GitHub <svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a href="afterme/privacy/">AFTERME privacy</a></div></footer>
+</body></html>
