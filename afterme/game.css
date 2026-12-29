@@ -21,10 +21,15 @@ nav a:hover,.studio:hover,.foot a:hover{color:var(--red)}
 h1 img{width:100%;height:auto;filter:drop-shadow(0 3px 10px #0a0809)}
 .tagline,.kicker,.availability{text-transform:uppercase;font-weight:650}
 .tagline{letter-spacing:.43em;padding-left:.43em;font-size:clamp(13px,1.13vw,20px);text-shadow:0 2px 5px black}
-.watch{width:fit-content;gap:13px;background:#e84429;color:#1b0d0c;padding:16px 25px;margin:30px auto 0;border-radius:3px;letter-spacing:-.02em;font-weight:800}
-.watch:hover{background:#ff694d}
-.watch span{font:600 14px ui-monospace,monospace;padding-left:13px;border-left:1px solid #46140c77}
-.availability{margin:20px 0 0;letter-spacing:.19em;color:var(--dim);font-size:11.5px}
+.heroActions{display:flex;justify-content:center;gap:12px;margin:28px auto 0}
+.playStore,.watch{display:flex;align-items:center;justify-content:center;gap:11px;white-space:nowrap;padding:14px 21px;border:1px solid transparent;border-radius:4px;letter-spacing:-.02em;font-weight:750}
+.playStore{background:#fa5c3e;color:#1b0d0c}
+.playStore:hover{background:#ff795e}
+.watch{background:#110f10a6;border-color:#fcebd275}
+.watch:hover{border-color:var(--paper);background:#312627}
+.watch span{font:600 14px ui-monospace,monospace;padding-left:11px;border-left:1px solid #fcebd257}
+.availability{margin:17px 0 0;letter-spacing:.13em;color:var(--dim);font-size:11.5px}
+.availability span{margin:0 .4em;color:var(--red)}
 .story{display:grid;grid-template-columns:1.08fr 1fr;align-items:center;gap:6%;padding:96px 0}
 .kicker{letter-spacing:.16em;color:#ff785b;font-size:12px;margin-bottom:14px}
 h2,h3{font:normal clamp(39px,4.65vw,68px)/1.06 Georgia,serif;letter-spacing:-.055em;text-wrap:balance}
@@ -60,7 +65,7 @@ video{height:min(91dvh,190vw);aspect-ratio:720/1544}
 .viewnav button{width:41px;height:41px}
 @media(min-width:2000px){.heroart{mask-image:linear-gradient(to right,transparent,black 16%,black 84%,transparent)}}
 @media(max-width:980px){
- .hero{height:66vw;min-height:565px}.heroart{height:85%}.heroText{width:60%}
+ .hero{height:66vw;min-height:565px}.heroart{height:85%}.heroText{width:max(60%,474px)}
  .story{gap:5%;padding-block:72px}.details{gap:4%}.frame{flex-basis:calc((100% - 40px)/3)}
  .prose,.details p{font-size:16px}
 }
@@ -72,8 +77,9 @@ video{height:min(91dvh,190vw);aspect-ratio:720/1544}
  .hero:before{background:linear-gradient(to bottom,transparent 32vw,#110f107d 49vw,var(--bg) 73vw)}
  .heroText{width:min(84%,480px);margin:auto;padding:0}
  .tagline{font-size:12px;letter-spacing:.34em;margin-top:3px}
- .watch{margin-top:24px;font-size:16px;padding:14px 22px}
- .availability{margin-top:16px;font-size:11px}
+ .heroActions{margin-top:23px}
+ .playStore,.watch{font-size:16px;padding:13px 17px}
+ .availability{margin-top:16px;font-size:11px;letter-spacing:.08em}
  .story,.details{grid-template-columns:1fr;gap:26px;padding:61px 0}
  .story h2{font-size:clamp(39px,8.9vw,51px)}.kicker{font-size:11px;margin-bottom:10px}
  .gallery{padding:45px 0 27px}.galleryhead{align-items:center;margin-bottom:22px}
@@ -86,6 +92,11 @@ video{height:min(91dvh,190vw);aspect-ratio:720/1544}
  dialog{top:45px}
  video{height:min(calc(100dvh - 85px),186vw)}
  #viewer img{height:min(calc(100dvh - 140px),157vw)}#viewer{width:min(89vw,max(300px,calc((100dvh - 140px)*.5625)))}
+}
+@media(max-width:520px){
+ .heroActions{flex-direction:column;width:min(100%,252px);gap:10px}
+ .availability{letter-spacing:.055em;font-size:clamp(10px,2.7vw,11px);text-wrap:balance}
+ .availability span{margin:0 .12em}
 }
 @media(max-width:510px){.frame{flex-basis:68%}.foot svg{display:none}.galleryhead{align-items:end}}
 @media(max-width:395px){.bar{font-size:13px}nav{gap:13px}.studio svg{width:16px}.foot{font-size:13px}.studio span{white-space:nowrap}.arrows{align-self:end}.galleryhead{gap:5px}}
