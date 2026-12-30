@@ -27,7 +27,7 @@ h1 img{width:100%;height:auto;filter:drop-shadow(0 3px 10px #0a0809)}
 .playStore:hover{background:#ff795e}
 .testFlight{background:#110f10a6;border-color:#fcebd275}
 .testFlight:hover{border-color:var(--paper);background:#312627}
-.watch{width:fit-content;min-height:44px;gap:10px;margin:7px auto 0;padding:0 12px;font-size:15px;font-weight:650}
+.watch{width:fit-content;min-height:44px;gap:10px;margin:7px auto 0;padding:0 12px;font-size:15px;font-weight:650;touch-action:manipulation}
 .watch:hover{color:#ff785b}
 .watch svg{width:14px;color:#ff785b}
 .watch span{font:600 13px ui-monospace,monospace;padding-left:11px;border-left:1px solid #fcebd257}
@@ -61,7 +61,7 @@ dialog{background:transparent;color:var(--paper);padding:0;border:0;overflow:vis
 dialog::backdrop{background:rgba(7,6,7,.94)}
 .close{position:absolute;top:0;right:-60px;font-size:30px;line-height:1}
 video,#viewer img{display:block;max-width:90vw;object-fit:contain;background:#110f10}
-video{height:min(91dvh,190vw);aspect-ratio:720/1544}
+video{aspect-ratio:9/16;width:min(calc(100vw - 144px),calc(91dvh * 9 / 16));height:auto}
 #viewer{width:min(62dvh,calc(100vw - 144px))}
 #viewer img{margin-inline:auto;max-width:100%;max-height:82dvh;touch-action:pan-y pinch-zoom}
 .viewnav{padding-top:12px;font-size:14px;gap:8px;text-align:center;text-wrap:balance}
@@ -93,7 +93,8 @@ video{height:min(91dvh,190vw);aspect-ratio:720/1544}
  .foot{justify-content:space-between;gap:12px;font-size:14px;flex-wrap:wrap;padding-bottom:30px}.foot a{gap:4px}.home{margin-right:0}
  .close{position:fixed;right:14px;top:12px;width:40px;height:40px;border-color:#857972;background:#171414}
  dialog{top:45px}
- video{height:min(calc(100dvh - 85px),186vw)}
+ video{width:min(90vw,calc((100dvh - 85px) * 9 / 16))}
+ #cinema .close{width:44px;height:44px}
  #viewer img{max-height:calc(100dvh - 150px)}
  #viewer{width:min(94vw,max(320px,calc((100dvh - 150px)*.75)))}
 }
@@ -114,4 +115,4 @@ video{height:min(91dvh,190vw);aspect-ratio:720/1544}
 @media(max-width:510px){.foot svg{display:none}}
 @media(max-width:395px){.bar{font-size:13px}nav{gap:13px}.studio svg{width:16px}.foot{font-size:13px}.studio span{white-space:nowrap}.arrows{align-self:end}.galleryhead{gap:5px}}
 @media(max-width:350px){nav a[href="#story"]{display:none}.viewnav{font-size:12px}.foot{gap:9px;font-size:12px}}
-@media(max-height:450px) and (orientation:landscape){.close{position:fixed;right:16px;top:12px}dialog{top:0}video{height:95dvh}#viewer img{max-height:73dvh}#viewer{width:300px}.viewnav{font-size:12px;gap:5px}.viewnav button{width:34px;height:34px}}
+@media(max-height:450px) and (orientation:landscape){.close{position:fixed;right:16px;top:12px}dialog{top:0}video{width:calc(95dvh * 9 / 16)}#viewer img{max-height:73dvh}#viewer{width:300px}.viewnav{font-size:12px;gap:5px}.viewnav button{width:34px;height:34px}}

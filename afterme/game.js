@@ -74,7 +74,11 @@ if (typeof player.showModal === 'function') {
     if (!plainClick(event)) return;
     event.preventDefault();
     player.showModal();
-    if (!video.hasAttribute('src')) video.src = watch.href;
+    if (!video.hasAttribute('src')) {
+      const mobile = window.matchMedia('(max-width: 730px), (pointer: coarse)').matches;
+      video.poster = video.dataset.poster;
+      video.src = mobile || navigator.connection?.saveData ? watch.dataset.mobile : watch.href;
+    }
     video.play().catch(() => { /* Native controls remain available. */ });
   });
   player.addEventListener('close', () => {
