@@ -15,8 +15,9 @@ nav{gap:34px}.studio,.foot a{gap:10px}
 .studio svg,.home svg,[data-scroll="-1"] svg,[data-image="-1"] svg{transform:rotate(180deg)}
 nav a:hover,.studio:hover,.foot a:hover{color:var(--red)}
 .hero{isolation:isolate;position:relative;display:flex;justify-content:center;align-items:end;text-align:center;height:clamp(650px,56vw,900px);overflow:hidden}
-.heroart{position:absolute;z-index:-2;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:2000px;object-fit:cover;object-position:50% 40%;height:92%}
-.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--bg) 5%,rgba(17,15,16,.97) 13%,rgba(17,15,16,.6) 33%,transparent 55%),radial-gradient(ellipse at 50% 39%,transparent 36%,#100d0e3d 78%,#100d0e9c)}
+.hero>picture{display:contents}
+.heroart{position:absolute;z-index:-2;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:2000px;object-fit:cover;object-position:50% 73%;height:74%}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,var(--bg) 26%,rgba(17,15,16,.77) 32%,transparent 49%),radial-gradient(ellipse at 50% 39%,transparent 36%,#100d0e3d 78%,#100d0e9c)}
 .heroText{width:min(620px,50vw);padding:0 0 15px}
 h1 img{width:100%;height:auto;filter:drop-shadow(0 3px 10px #0a0809)}
 .tagline,.kicker,.availability{text-transform:uppercase;font-weight:650}
@@ -68,7 +69,7 @@ video{aspect-ratio:9/16;width:min(calc(100vw - 144px),calc(91dvh * 9 / 16));heig
 .viewnav button{width:44px;height:44px;flex:none}
 @media(min-width:2000px){.heroart{mask-image:linear-gradient(to right,transparent,black 16%,black 84%,transparent)}}
 @media(max-width:980px){
- .hero{height:70vw;min-height:605px}.heroart{height:85%}.heroText{width:max(60%,474px)}
+ .hero{height:70vw;min-height:605px}.heroart{height:68%}.hero:before{background:linear-gradient(0deg,var(--bg) 32%,transparent 51%)}.heroText{width:max(60%,474px)}
  .story{gap:5%;padding-block:72px}.details{gap:4%}
  .prose,.details p{font-size:16px}
 }
@@ -76,7 +77,7 @@ video{aspect-ratio:9/16;width:min(calc(100vw - 144px),calc(91dvh * 9 / 16));heig
  .wrap{width:89%}.bar{font-size:14px;height:60px}
  .studio{gap:5px}.studio svg{width:18px}nav{gap:18px}
  .hero{height:auto;min-height:0;display:block;padding-top:52vw}
- .heroart{width:153%;height:auto;max-width:none;left:48%;object-position:49% 45%}
+ .heroart{width:112%;height:auto;max-width:none;left:50%}
  .hero:before{background:linear-gradient(to bottom,transparent 32vw,#110f107d 49vw,var(--bg) 73vw)}
  .heroText{width:min(84%,480px);margin:auto;padding:0}
  .tagline{font-size:12px;letter-spacing:.34em;margin-top:3px}
