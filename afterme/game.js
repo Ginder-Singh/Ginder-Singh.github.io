@@ -75,9 +75,8 @@ if (typeof player.showModal === 'function') {
     event.preventDefault();
     player.showModal();
     if (!video.hasAttribute('src')) {
-      const mobile = window.matchMedia('(max-width: 730px), (pointer: coarse)').matches;
       video.poster = video.dataset.poster;
-      video.src = mobile || navigator.connection?.saveData ? watch.dataset.mobile : watch.href;
+      video.src = watch.href;
     }
     video.play().catch(() => { /* Native controls remain available. */ });
   });
